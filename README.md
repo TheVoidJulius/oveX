@@ -1,46 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# oveX (Octova)
 
-## Getting Started
+Landing page for **Octova**, a Hinglish-first tool for creating captioned, vertical short-form videos. Live site: https://ovex-seven.vercel.app/
 
-First, run the development server:
+Built with Next.js 16 (App Router, webpack), React 19, TypeScript, Tailwind CSS 3, Motion and Lenis smooth scrolling.
+
+## Getting started
+
+Requires Node.js 20.9 or newer.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [https://ovex-seven.vercel.app/] with your browser to see the result.
+Then open http://localhost:3000.
 
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command         | What it does                         |
+| --------------- | ------------------------------------ |
+| `npm run dev`   | Start the dev server (webpack)       |
+| `npm run build` | Create a production build            |
+| `npm start`     | Serve the production build           |
+| `npm run lint`  | Run ESLint                           |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app/` – root layout (fonts, SEO metadata, theme provider) and the single landing page
+- `src/components/` – page sections (hero, demo, FAQ, pricing, early-access form, ...)
+- `src/config/brand.ts` – brand name, taglines, URLs and SEO values (single source of truth)
+- `src/config/content.ts` – all section copy, FAQ items, features and form options
+- `src/lib/api.ts` – early-access form submission (not connected to a backend yet, so it fails closed)
+- `src/lib/analytics.ts` – analytics event adapter (logs to the console in development)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Not wired up yet
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+These still need real values: the early-access backend in `src/lib/api.ts`, and (marked `TODO: CONNECT`) the feedback-call link and canonical URL in `src/config/brand.ts`, and an analytics provider in `src/lib/analytics.ts`.
 
-## Deploy on Vercel
+## Maintainer
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-
-## Development
-
-This project is actively maintained.
-Updates and improvements are tracked through GitHub.
-
-
-
-made by pushkar 
-
+This project is actively maintained; updates are tracked through GitHub. Made by Pushkar.
