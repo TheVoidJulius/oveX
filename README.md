@@ -35,7 +35,7 @@ Then open http://localhost:3000.
 
 ## Not wired up yet
 
-These still need real values: the early-access backend in `src/lib/api.ts`, and (marked `TODO: CONNECT`) the feedback-call link and canonical URL in `src/config/brand.ts`, and an analytics provider in `src/lib/analytics.ts`.
+These still need real values (most are marked `TODO: CONNECT`): the early-access backend in `src/lib/api.ts`, the feedback-call link and canonical URL in `src/config/brand.ts`, and an analytics provider in `src/lib/analytics.ts`.
 
 ## Maintainer
 
