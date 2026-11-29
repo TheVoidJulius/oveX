@@ -203,9 +203,11 @@ export default function EarlyAccessForm() {
               placeholder="Your name"
               value={formData.name}
               onChange={(e) => handleChange('name', e.target.value)}
+              aria-invalid={errors.name ? true : undefined}
+              aria-describedby={errors.name ? 'form-name-error' : undefined}
               autoComplete="name"
             />
-            {errors.name && <div className="form-error">{errors.name}</div>}
+            {errors.name && <div id="form-name-error" className="form-error">{errors.name}</div>}
           </div>
 
           {/* Email */}
@@ -218,9 +220,11 @@ export default function EarlyAccessForm() {
               placeholder="you@example.com"
               value={formData.email}
               onChange={(e) => handleChange('email', e.target.value)}
+              aria-invalid={errors.email ? true : undefined}
+              aria-describedby={errors.email ? 'form-email-error' : undefined}
               autoComplete="email"
             />
-            {errors.email && <div className="form-error">{errors.email}</div>}
+            {errors.email && <div id="form-email-error" className="form-error">{errors.email}</div>}
           </div>
 
           {/* WhatsApp (optional) */}
@@ -245,13 +249,15 @@ export default function EarlyAccessForm() {
               className="form-select"
               value={formData.creatorType}
               onChange={(e) => handleChange('creatorType', e.target.value)}
+              aria-invalid={errors.creatorType ? true : undefined}
+              aria-describedby={errors.creatorType ? 'form-creator-type-error' : undefined}
             >
               <option value="">Select…</option>
               {creatorTypes.map((type) => (
                 <option key={type} value={type}>{type}</option>
               ))}
             </select>
-            {errors.creatorType && <div className="form-error">{errors.creatorType}</div>}
+            {errors.creatorType && <div id="form-creator-type-error" className="form-error">{errors.creatorType}</div>}
           </div>
 
           {/* Monthly Videos */}
@@ -262,13 +268,15 @@ export default function EarlyAccessForm() {
               className="form-select"
               value={formData.monthlyVideos}
               onChange={(e) => handleChange('monthlyVideos', e.target.value)}
+              aria-invalid={errors.monthlyVideos ? true : undefined}
+              aria-describedby={errors.monthlyVideos ? 'form-monthly-videos-error' : undefined}
             >
               <option value="">Select…</option>
               {videoVolumes.map((vol) => (
                 <option key={vol} value={vol}>{vol} videos</option>
               ))}
             </select>
-            {errors.monthlyVideos && <div className="form-error">{errors.monthlyVideos}</div>}
+            {errors.monthlyVideos && <div id="form-monthly-videos-error" className="form-error">{errors.monthlyVideos}</div>}
           </div>
 
           {/* Error message */}
