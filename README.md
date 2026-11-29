@@ -14,10 +14,20 @@ pnpm dev
 bun dev
 ```
 
-Open [https://ovex-seven.vercel.app/] with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+The deployed site is at [https://ovex-seven.vercel.app/](https://ovex-seven.vercel.app/).
+
+Other scripts:
+
+```bash
+npm run build   # production build
+npm run start   # serve the production build
+npm run lint    # run ESLint
+```
 
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to load and optimize the Inter, Noto Sans Devanagari and Anton Google Fonts (see `src/app/layout.tsx`).
 
 ## Learn More
 
